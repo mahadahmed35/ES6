@@ -31,6 +31,43 @@
 // const mySymbol = Symbol();
 // console.log(typeof mySymbol);
 
-// Creating Symbols.
-const mo = Symbol('mo');
-console.log(mo)
+// Creating Symbols and adding a description.
+// const mo = Symbol('mo');
+// console.log(mo);
+
+// Using symbols in object.
+// const secretKey = Symbol('secret');
+
+// const user = {
+//     name: "moh",
+//     [secretKey]: "private metadata",
+// }
+
+// console.log(user.name);
+// console.log(user[secretKey] = "updated metadata");
+
+// Symbols are not included normal object enumeration.
+
+// const id = Symbol("id");
+
+// const user = {
+//     name: "Mo",
+//     age: 20,
+//     [id]: 123
+// };
+
+
+// console.log(Object.keys(user));
+// console.log(Object.values(user));
+// console.log(Object.entries(user));
+// console.log(JSON.stringify(user));
+
+//
+// console.log(Object.getOwnPropertySymbols(user));
+// console.log(Reflect.ownKeys(user));
+
+const symbol1 = Symbol('userId')
+const symbol2 = Symbol('userId');
+
+console.log(symbol1 === symbol2);
+console.log(symbol2);
