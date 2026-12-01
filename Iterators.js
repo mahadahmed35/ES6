@@ -12,3 +12,30 @@
 // console.log(worker.next());
 // console.log(worker.next());
 // console.log(worker.next());
+
+// Make the ticket machine iterable.
+const ticketMachine = {
+    [Symbol.iterator](){
+        let ticket = 1;
+        return {
+            next(){
+                if(ticket <=3){
+                    return {
+                        value: ticket++,
+                        done: false
+                    };
+                }
+                return{
+                    value: undefined,
+                    done: true,
+                }
+            }
+        }
+    }
+
+};
+
+
+for(const ticket of ticketMachine){
+    console.log(ticket);
+}
