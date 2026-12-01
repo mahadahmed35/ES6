@@ -17,13 +17,20 @@
 // console.log(bowl);
 
 //
-const id1 = Symbol("id");
-const id2 = Symbol("id");
+// const id1 = Symbol("id");
+// const id2 = Symbol("id");
 
-const user = {
-    [id1]: 101,
-    [id2]: "developer-identifier"
-};
+// const user = {
+//     [id1]: 101,
+//     [id2]: "developer-identifier"
+// };
 
-console.log(user[id1]); // 101
-console.log(user[id2]); // developer-identifier
+// console.log(user[id1]); // 101
+// console.log(user[id2]); // developer-identifier
+// console.log(id1 !== id2);
+// const mySymbol = Symbol();
+// console.log(typeof mySymbol);
+
+// Creating Symbols.
+const mo = Symbol('mo');
+console.log(mo)
